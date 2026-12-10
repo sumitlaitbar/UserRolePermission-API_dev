@@ -1,0 +1,70 @@
+﻿using Microsoft.EntityFrameworkCore;
+using PolicyAPI.Models.PermissionModels;
+using UserRolePermissiondev.DataAccess.Data;
+using UserRolePermissiondev.DataAccess.Repository.IRepository;
+using UserRolePermissiondev.Models.DTOs.ResponseDTOs;
+using UserRolePermissiondev.Utilities.Dtos.ResponseDTOs;
+
+namespace UserRolePermissiondev.DataAccess.Repository
+{
+    public class RoleRepository : IRoleRepository
+    {
+        private readonly ApplicationDbContext _context;
+
+        public RoleRepository(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<List<RoleResponseDto>> GetRolesByIdAsync(long organizationId)
+        {
+            var roles = await _context.Roles
+                  .AsNoTracking()
+                  .Where(role => role.OrganizationId == organizationId)
+                  .Where(role => role.Status == "ACTV")
+                  .Select(role => new
+                  {
+                      role.RoleId,
+                      role.RoleName
+                  })
+                  .ToListAsync();
+
+            return roles
+                 .GroupBy(role => role.RoleName)
+                 .Select(group => new RoleResponseDto
+                 {
+                     RoleName = group.Key,
+                     RoleIds = group.Select(role => role.RoleId).ToList()
+
+                 })
+                 .ToList();
+        }
+
+        public async Task<List<RoleAppResponseDto>> GetAppsByRoleIdsAsync(
+        long organizationId,
+        List<long> roleIds)
+        {
+            if (roleIds == null || roleIds.Count == 0)
+            {
+                return new List<RoleAppResponseDto>();
+            }
+
+            var result = await _context.Roles
+                .AsNoTracking()
+                .Where(role =>
+                    role.OrganizationId == organizationId &&
+                    role.Status == "ACTV" &&
+                    roleIds.Contains(role.RoleId))
+                .Select(role => new RoleAppResponseDto
+                {
+                    RoleId = role.RoleId,
+                    RoleName = role.RoleName,
+                    AppId = role.AppId,
+                    AppName = role.App.AppName
+                })
+                .ToListAsync();
+
+            return result;
+        }
+    }
+}   
