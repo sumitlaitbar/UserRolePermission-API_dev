@@ -1,0 +1,1 @@
+﻿select * from MASTER_DATA.ORGANIZATIONS;

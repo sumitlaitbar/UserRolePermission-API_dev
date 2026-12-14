@@ -5,8 +5,8 @@ namespace UserRolePermissiondev.Services.AppServices.Interface
     public interface IGetAppService
     {
         Task<List<App>> GetAppsAsync(
-            int organizationId,
-            List<long>? roleIds
+            long OrganizationId,
+            List<long>? RoleIds
         );
     }
 }

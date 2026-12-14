@@ -1,33 +1,43 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using UserRolePermissiondev.Services.RoleServices.Interface;
+using UserRolePermissiondev.Utilities.Dtos.RequestDTOs;
 
 namespace UserRolePermissiondev.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/Roles")]
     [ApiController]
-    public class RolesController(IGetRoleService getRoleService) : ControllerBase
+    public class RolesController : ControllerBase
     {
-        [HttpGet]
-        public async Task<IActionResult> GetRoles(
-            [FromQuery] long organizationId)
+        private readonly IGetRoleService _getRoleService;
+
+        public RolesController(IGetRoleService getRoleService)  
         {
-            var roles = await getRoleService.GetRolesByIdAsync(organizationId);
+            _getRoleService = getRoleService;
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> GetRoles(
+            [FromBody] RoleRequestDto request)
+        {
+            if(request.OrganizationId <=0)              
+            {
+                return BadRequest("Invalid OrganizationId");
+               
+            }
+            var roles = await _getRoleService.GetRolesByIdAsync(request.OrganizationId);
 
             return Ok(roles);
         }
 
-        [HttpGet("Apps")]
-        public async Task<IActionResult> GetAppsByRoleIds(
-        [FromQuery] long organizationId,
-        [FromQuery] List<long> roleIds)
+        [HttpPost("Apps")]
+        public async Task<IActionResult> GetAppsByRoleIds([FromBody] RoleAppsRequestDto request)
         {
-            if (organizationId <= 0 || roleIds == null || !roleIds.Any())
+            if (request.OrganizationId <= 0 || request.RoleIds == null || !request.RoleIds.Any())
             {
                 return BadRequest("OrganizationId and RoleIds are required.");
             }
 
-            var apps = await getRoleService.GetAppsByRoleIdsAsync(
-                organizationId, roleIds);
+            var apps = await _getRoleService.GetAppsByRoleIdsAsync( request.OrganizationId, request.RoleIds);
 
             return Ok(apps);
         }

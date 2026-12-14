@@ -15,19 +15,19 @@ namespace UserRolePermissiondev.DataAccess.Repository
         }
 
         public async Task<List<App>> GetAppsAsync(
-            int organizationId,
-            List<long>? roleIds)
+            long OrganizationId,
+            List<long>? RoleIds)
         {
             // Get active roles belonging to selected organizations.
             var query = _db.Roles
                 .Where(role =>
-                    organizationId == role.OrganizationId && role.Status == "ACTV");
+                    OrganizationId == role.OrganizationId && role.Status == "ACTV");
 
             // If roles are selected, filter by selected role IDs.
-            if (roleIds != null && roleIds.Count > 0)
+            if (RoleIds != null && RoleIds.Count > 0)
             {
                 query = query.Where(role =>
-                    roleIds.Contains(role.RoleId));
+                    RoleIds.Contains(role.RoleId));
             }   
 
             // Get unique apps associated with those roles.

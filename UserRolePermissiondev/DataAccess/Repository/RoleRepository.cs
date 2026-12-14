@@ -16,11 +16,11 @@ namespace UserRolePermissiondev.DataAccess.Repository
             _context = context;
         }
 
-        public async Task<List<RoleResponseDto>> GetRolesByIdAsync(long organizationId)
+        public async Task<List<RoleResponseDto>> GetRolesByIdAsync(long OrganizationId)
         {
             var roles = await _context.Roles
                   .AsNoTracking()
-                  .Where(role => role.OrganizationId == organizationId)
+                  .Where(role => role.OrganizationId == OrganizationId)
                   .Where(role => role.Status == "ACTV")
                   .Select(role => new
                   {
@@ -40,8 +40,8 @@ namespace UserRolePermissiondev.DataAccess.Repository
                  .ToList();
         }
 
-        public async Task<List<RoleAppResponseDto>> GetAppsByRoleIdsAsync(
-        long organizationId,
+        public async Task<List<RoleAppResponseDto>>     GetAppsByRoleIdsAsync(
+        long OrganizationId,
         List<long> roleIds)
         {
             if (roleIds == null || roleIds.Count == 0)
@@ -52,7 +52,7 @@ namespace UserRolePermissiondev.DataAccess.Repository
             var result = await _context.Roles
                 .AsNoTracking()
                 .Where(role =>
-                    role.OrganizationId == organizationId &&
+                    role.OrganizationId == OrganizationId &&
                     role.Status == "ACTV" &&
                     roleIds.Contains(role.RoleId))
                 .Select(role => new RoleAppResponseDto

@@ -9,7 +9,7 @@ namespace UserRolePermissiondev.Services.RoleServices.Interface
         Task<List<RoleResponseDto>> GetRolesByIdAsync(long organizationId);
 
         Task<List<RoleAppResponseDto>> GetAppsByRoleIdsAsync(
-            long organizationId,
+            long OrganizationId,
             List<long> roleIds);
     }
 }

@@ -5,7 +5,7 @@ namespace UserRolePermissiondev.DataAccess.Repository.IRepository
     public interface IAppRepository
     {
         Task<List<App>> GetAppsAsync(
-            int organizationId,
+            long organizationId,
             List<long>? roleIds
         );
     }

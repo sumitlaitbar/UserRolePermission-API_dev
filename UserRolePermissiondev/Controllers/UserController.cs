@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using UserRolePermissiondev.Services.UserServices.Interface;
+using UserRolePermissiondev.Utilities.Dtos.RequestDTOs;
 
 namespace UserRolePermissiondev.Controllers
 {
@@ -14,26 +15,19 @@ namespace UserRolePermissiondev.Controllers
             _getUserService = getUserService;
         }
 
-        [HttpGet]
-        public async Task<IActionResult> GetUsers(
-            [FromQuery] string? searchTerm,
-            [FromQuery] string? status,
-            [FromQuery] long? organizationId,
-            [FromQuery] List<long>? roleIds,
-            [FromQuery] List<long>? appIds,
-            [FromQuery] int pageNumber = 1,
-            [FromQuery] int pageSize = 100)
+        [HttpPost]
+        public async Task<IActionResult> GetUsers([FromBody] UsersRequestDto request)
         {
             // Validate page number
-            if (pageNumber < 1)
+            if (request.pageNumber < 1)
             {
                 return BadRequest(
                     "Page number must be greater than 0."
                 );
             }
 
-            // Validate page size
-            if (pageSize < 1)
+            // Validate page sizes
+            if (request.pageSize < 1)
             {
                 return BadRequest(
                     "Page size must be greater than 0."
@@ -41,24 +35,18 @@ namespace UserRolePermissiondev.Controllers
             }
 
             // Maximum page size
-            pageSize = Math.Min(pageSize, 300);
+            request.pageSize = Math.Min(request.pageSize, 300);
 
-            var result = await _getUserService.GetUsersAsync(
-                searchTerm,
-                status,
-                organizationId,
-                roleIds,
-                appIds,
-                pageNumber,
-                pageSize
+            var users = await _getUserService.GetUsersAsync(
+               organizationId: request.organizationId,
+               roleIds:request.roleIds,
+                appIds:request.appIds,
+                status:request.status,
+                pageNumber:request.pageNumber,
+                pageSize:request.pageSize,
+                searchTerm: request.searchTerm
             );
-
-            Console.WriteLine(
-                $"Users returned: {result.Items.Count}, " +
-                $"Total matching users: {result.TotalCount}"
-            );
-
-            return Ok(result);
+            return Ok(users);
         }
     }
 }

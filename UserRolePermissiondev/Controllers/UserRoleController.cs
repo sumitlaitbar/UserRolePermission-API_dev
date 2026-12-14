@@ -19,16 +19,16 @@ namespace UserRolePermissiondev.Controllers
             _getUserRoleServices = getUserRoleServices;
         }
 
-        // GET: api/user-roles/101
+        // GET: api/user-roles/users-data
         // Gets ALL role assignments for the selected user.
         // Frontend will use OrganizationUnitId to display unique existing units.
-        [HttpGet("{userId:long}")]
-        public async Task<IActionResult> GetUserRoles(long userId)
+        [HttpPost("users-data")]
+        public async Task<IActionResult> GetUserRoles([FromBody] long userId)
         {
             if (userId <= 0)
             {
                 return BadRequest("Invalid user ID.");
-            }
+            }   
 
             var userRoles =
                 await _getUserRoleServices
@@ -37,7 +37,7 @@ namespace UserRolePermissiondev.Controllers
             return Ok(userRoles);
         }
 
-        // POST: api/user-roles
+        // POST: api/user-role 
         // Creates new user role assignments.
         [HttpPost]
         public async Task<IActionResult> CreateUserRoles(

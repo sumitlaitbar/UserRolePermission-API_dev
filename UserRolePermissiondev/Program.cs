@@ -30,7 +30,9 @@ builder.Services.AddCors(options =>
             .WithOrigins("http://localhost:3000")
             .AllowAnyHeader()
             .AllowAnyMethod();
-    });
+            
+
+    }); 
 });
 
 // 5. Register application services
@@ -48,6 +50,7 @@ if (app.Environment.IsDevelopment())
 // 7. Middleware
 app.UseHttpsRedirection();
 app.UseCors("UserRolePermissionUI");
+app.UseAuthentication();
 app.UseAuthorization();
 
 // 8. Map controllers

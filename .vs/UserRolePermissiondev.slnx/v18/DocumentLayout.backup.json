@@ -1,0 +1,945 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\docker-compose-dev.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\docker-compose-dev.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\updateuserrolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\updateuserrolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\sp_call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\sp_call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\apprequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\apprequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\userservices\\getuserservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\userservices\\getuserservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\userrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\userservices\\interface\\igetuserservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\userservices\\interface\\igetuserservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\usersrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\usersrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\updateuserroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\updateuserroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\userorganizationunitassignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\userorganizationunitassignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\createuserrolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\createuserrolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\rolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\rolerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\organizationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\organizationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\createuserroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\createuserroleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\responsedtos\\roleappresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\responsedtos\\roleappresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\roleappsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\roleappsrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\appservices\\getappservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\appservices\\getappservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\appservices\\interface\\igetappservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\appservices\\interface\\igetappservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\roleservices\\getroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\roleservices\\getroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\roleservices\\interface\\igetroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\roleservices\\interface\\igetroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\utilities\\dtos\\requestdtos\\getuserrolesbyusersrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\utilities\\dtos\\requestdtos\\getuserrolesbyusersrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\organizationservices\\getorganizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\organizationservices\\getorganizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\organizationservices\\interface\\igetorganizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\organizationservices\\interface\\igetorganizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dependancyinjection\\servicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dependancyinjection\\servicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\iuserrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\iuserrolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\userroleservices\\getuserroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\userroleservices\\getuserroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\services\\userroleservices\\interface\\igetuserroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\services\\userroleservices\\interface\\igetuserroleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\models\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\models\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\userrolepermissiondev.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\userrolepermissiondev.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\isp_call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\isp_call.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|c:\\users\\sumit.laitbar\\source\\repos\\userrolepermissiondev\\userrolepermissiondev\\dataaccess\\repository\\irepository\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5606A608-DA16-AD77-8359-8DCBA438FDE4}|UserRolePermissiondev\\UserRolePermissiondev.csproj|solutionrelative:userrolepermissiondev\\dataaccess\\repository\\irepository\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sumit.laitbar\\AppData\\Local\\Temp\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:45:17.346Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateUserRoleRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UpdateUserRoleRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UpdateUserRoleRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UpdateUserRoleRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UpdateUserRoleRequestDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T11:58:42.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\.gitignore",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\.gitignore",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\.gitignore",
+              "RelativeToolTip": "UserRolePermissiondev\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-10T05:01:27.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Docker-compose-dev.yaml",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Docker-compose-dev.yaml",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Docker-compose-dev.yaml",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Docker-compose-dev.yaml",
+              "RelativeToolTip": "UserRolePermissiondev\\Docker-compose-dev.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-14T10:34:50.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UserRoleRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\UserRoleRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UserRoleRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\UserRoleRepository.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAswHoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T10:42:18.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\AppRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\AppRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\AppRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\AppRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:35:11.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T06:30:36.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrganizationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\OrganizationRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\OrganizationRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\OrganizationRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\OrganizationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T07:03:54.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Program.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Program.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Program.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T11:20:49.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SP_Call.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\SP_Call.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\SP_Call.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\SP_Call.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\SP_Call.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T12:48:37.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T09:26:13.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrganizationController.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\OrganizationController.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Controllers\\OrganizationController.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\OrganizationController.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Controllers\\OrganizationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T04:55:31.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetUserServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserServices\\GetUserServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\UserServices\\GetUserServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserServices\\GetUserServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\UserServices\\GetUserServices.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:47:47.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAYwAkBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:36:41.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\appsettings.json",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\appsettings.json",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\appsettings.json",
+              "RelativeToolTip": "UserRolePermissiondev\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-31T09:21:12.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRoleController.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\UserRoleController.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Controllers\\UserRoleController.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\UserRoleController.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Controllers\\UserRoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T10:54:47.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserRolePermissiondev\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-30T11:18:14.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IGetUserServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserServices\\Interface\\IGetUserServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\UserServices\\Interface\\IGetUserServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserServices\\Interface\\IGetUserServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\UserServices\\Interface\\IGetUserServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T09:29:28.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsersRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UsersRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UsersRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UsersRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\UsersRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:29:25.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateUserRoleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UpdateUserRoleResponseDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UpdateUserRoleResponseDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UpdateUserRoleResponseDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UpdateUserRoleResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T11:59:04.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserOrganizationUnitAssignmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UserOrganizationUnitAssignmentDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UserOrganizationUnitAssignmentDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UserOrganizationUnitAssignmentDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\UserOrganizationUnitAssignmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:50:00.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateUserRoleRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\CreateUserRoleRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\CreateUserRoleRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\CreateUserRoleRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\CreateUserRoleRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T11:13:00.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RoleRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T06:40:28.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrganizationResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\OrganizationResponseDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\OrganizationResponseDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\OrganizationResponseDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\OrganizationResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T11:37:02.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RoleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleResponseDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleResponseDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleResponseDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T13:10:45.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppController.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\AppController.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Controllers\\AppController.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Controllers\\AppController.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Controllers\\AppController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T06:30:59.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\RoleRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\RoleRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowCoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:34:49.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T12:49:15.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\AppRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\AppRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\AppRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\AppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:32:59.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateUserRoleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\CreateUserRoleResponseDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\CreateUserRoleResponseDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\CreateUserRoleResponseDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\CreateUserRoleResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T11:13:33.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoleAppResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleAppResponseDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleAppResponseDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleAppResponseDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\ResponseDTOs\\RoleAppResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T04:57:24.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RoleAppsRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleAppsRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleAppsRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleAppsRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\RoleAppsRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T06:48:56.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetAppServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\AppServices\\GetAppServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\AppServices\\GetAppServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\AppServices\\GetAppServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\AppServices\\GetAppServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T07:06:06.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IGetAppServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\AppServices\\Interface\\IGetAppServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\AppServices\\Interface\\IGetAppServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\AppServices\\Interface\\IGetAppServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\AppServices\\Interface\\IGetAppServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T06:35:14.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetRoleServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\RoleServices\\GetRoleServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\RoleServices\\GetRoleServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\RoleServices\\GetRoleServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\RoleServices\\GetRoleServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T06:58:15.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IGetRoleServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\RoleServices\\Interface\\IGetRoleServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\RoleServices\\Interface\\IGetRoleServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\RoleServices\\Interface\\IGetRoleServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\RoleServices\\Interface\\IGetRoleServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:31:16.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetUserRolesByUsersRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\GetUserRolesByUsersRequestDto.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\GetUserRolesByUsersRequestDto.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\GetUserRolesByUsersRequestDto.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Utilities\\Dtos\\RequestDTOs\\GetUserRolesByUsersRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T11:48:52.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAppRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IAppRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IAppRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IAppRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IAppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:36:32.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IRoleRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:35:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GetOrganizationService.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\OrganizationServices\\GetOrganizationService.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\OrganizationServices\\GetOrganizationService.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\OrganizationServices\\GetOrganizationService.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\OrganizationServices\\GetOrganizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:27:14.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IGetOrganizationService.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\OrganizationServices\\Interface\\IGetOrganizationService.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\OrganizationServices\\Interface\\IGetOrganizationService.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\OrganizationServices\\Interface\\IGetOrganizationService.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\OrganizationServices\\Interface\\IGetOrganizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T06:08:07.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ServicesRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DependancyInjection\\ServicesRegistration.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DependancyInjection\\ServicesRegistration.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DependancyInjection\\ServicesRegistration.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DependancyInjection\\ServicesRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T13:17:33.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IUserRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRoleRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRoleRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRoleRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T10:41:51.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GetUserRoleServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserRoleServices\\GetUserRoleServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\UserRoleServices\\GetUserRoleServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserRoleServices\\GetUserRoleServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\UserRoleServices\\GetUserRoleServices.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAowH8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T11:19:40.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IGetUserRoleServices.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserRoleServices\\Interface\\IGetUserRoleServices.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Services\\UserRoleServices\\Interface\\IGetUserRoleServices.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Services\\UserRoleServices\\Interface\\IGetUserRoleServices.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Services\\UserRoleServices\\Interface\\IGetUserRoleServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T10:39:55.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Role.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Models\\Role.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T09:26:38.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Person.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Models\\Person.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAcwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:15:29.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Models\\UserRole.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\UserRole.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Models\\UserRole.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:15:52.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Organization.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Models\\Organization.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\Organization.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Models\\Organization.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:15:08.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\App.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\Models\\App.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\Models\\App.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\Models\\App.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T06:07:46.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T09:27:29.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T12:58:43.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\appsettings.Development.json",
+              "RelativeToolTip": "UserRolePermissiondev\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-02T05:49:43.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UserRolePermissiondev.csproj",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\UserRolePermissiondev.csproj",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\UserRolePermissiondev.csproj",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\UserRolePermissiondev.csproj",
+              "RelativeToolTip": "UserRolePermissiondev\\UserRolePermissiondev.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-30T10:00:21.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ISP_Call.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\ISP_Call.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\ISP_Call.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\ISP_Call.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\ISP_Call.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T12:59:09.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IOrganizationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IOrganizationRepository.cs",
+              "RelativeDocumentMoniker": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IOrganizationRepository.cs",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\source\\repos\\UserRolePermissiondev\\UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IOrganizationRepository.cs",
+              "RelativeToolTip": "UserRolePermissiondev\\DataAccess\\Repository\\IRepository\\IOrganizationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T07:06:41.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\sumit.laitbar\\AppData\\Local\\Temp\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\sumit.laitbar\\AppData\\Local\\Temp\\SQLQuery1.sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-01T12:12:19.015Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

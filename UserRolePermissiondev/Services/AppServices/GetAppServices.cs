@@ -1,4 +1,5 @@
-﻿using PolicyAPI.Models.PermissionModels;
+﻿using PolicyAPI.Models.MasterModels;
+using PolicyAPI.Models.PermissionModels;
 using UserRolePermissiondev.DataAccess.Repository.IRepository;
 using UserRolePermissiondev.Services.AppServices.Interface;
 
@@ -14,12 +15,12 @@ namespace UserRolePermissiondev.Services.AppServices
         }
 
         public async Task<List<App>> GetAppsAsync(
-            int organizationId,
-            List<long>? roleIds)
+            long OrganizationId,
+            List<long>? RoleIds)
         {
             return await _appRepository.GetAppsAsync(
-                organizationId,
-                roleIds
+                OrganizationId,
+                RoleIds
             );
         }
     }
