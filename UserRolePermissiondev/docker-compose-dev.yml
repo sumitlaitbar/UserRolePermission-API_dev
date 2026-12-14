@@ -1,0 +1,79 @@
+services:
+  policy_api_dev:
+    build:
+      context: ./  # Build context is workspace root
+      # dockerfile: DevOps/dev/api/Dockerfile.API.dev
+      # args:
+      #   GITHUB_PAT: ${GITHUB_PAT}
+    image: datastackdevops/user_role_permissions_api:0.0.1
+    container_name: user_role_permissions_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=dev # Development, Test, UAT, Production
+    ports:     
+      - "9090:8080"        # 7001,  7002, 7002, 7002
+    volumes:        
+      - /home/dsadmin/ERP/UserRolePermissions/Logs:/app\Logs/:rw
+    extra_hosts:
+      - "test-webapp-deployment-config-api.ipca.com:172.145.1.110"
+      - "dev-master-api.ipca.com:172.145.1.102"
+      - "dev-common-api.ipca.com:172.145.1.102"
+      - "dev-financial-notes.ipca.com:172.145.1.102"
+      - "dev-stock-allocation.ipca.com:172.145.1.102"
+      - "dev-stock-transfer.ipca.com:172.145.1.102"
+      - "dev-inventory-management.ipca.com:172.145.1.102"
+      - "dev-financial-notes-api.ipca.com:172.145.1.102"
+      - "dev-stock-allocation-api.ipca.com:172.145.1.102"
+      - "dev-stock-transfer-api.ipca.com:172.145.1.102"
+      - "dev-inventory-management-api.ipca.com:172.145.1.102"
+      - "dev-purchase-returns.ipca.com:172.145.1.102"
+      - "dev-purchase-returns-api.ipca.com:172.145.1.102"
+      - "dev-inventory-ledger-api.ipca.com:172.145.1.102"
+      - "dev-notification-api.ipca.com:172.145.1.102"
+      - "dev-app-permissions-api.ipca.com:172.145.1.102"
+      - "dev-app-permissions.ipca.com:172.145.1.102"
+      - "dev-workflow-engine.ipca.com:172.145.1.104"
+      - "dev-workflow-api.ipca.com:172.145.1.104"
+      - "dev-workflow.ipca.com:172.145.1.104"
+      - "dev-batch-processor-api.ipca.com:172.145.1.104"
+      - "dev-kafka-ui.ipca.com:172.145.1.107"
+      - "dev-rego-opa-policy.ipca.com:172.145.1.108"
+      - "dev-rego-item-policy.ipca.com:172.145.1.108"
+      - "dev-policy-api.ipca.com:172.145.1.108"
+      - "dev-sales-order.ipca.com:172.145.1.109"
+      - "dev-sales-order-api.ipca.com:172.145.1.109"
+      - "dev-rabitmq-service-queue-api.ipca.com:172.145.1.109"
+      - "dev-inventory-service-api.ipca.com:172.145.1.109"
+      - "dev-sales-mis.ipca.com:172.145.1.109"
+      - "dev-sales-mis-api.ipca.com:172.145.1.109"
+      - "dev-tender.ipca.com:172.145.1.110"
+      - "dev-tender-api.ipca.com:172.145.1.110"
+      - "dev-accounting.ipca.com:172.145.1.110"
+      - "dev-accounting-api.ipca.com:172.145.1.110"
+      - "dev-reports-api.ipca.com:172.145.1.110"
+      - "dev-reports-ui.ipca.com:172.145.1.110"
+      - "dev-url-management.ipca.com:172.145.1.110"
+      - "dev-url-management-api.ipca.com:172.145.1.110"
+      - "dev-journal-voucher-ui.ipca.com:172.145.1.110"
+      - "dev-journal-voucher-api.ipca.com:172.145.1.110"
+      - "dev-master-ui-ui.ipca.com:172.145.1.110"
+      - "dev-master-ui-api.ipca.com:172.145.1.110"
+      - "dev-lock-manager.ipca.com:172.145.1.111"
+      - "dev-sales-return-api.ipca.com:172.145.1.111"
+      - "dev-sales-return.ipca.com:172.145.1.111"
+      - "dev-erp.ipca.com:172.145.1.111"
+      - "dev-accounting-ledger.ipca.com:172.145.1.111"
+      - "dev-erp-websocket.ipca.com:172.145.1.111"
+      - "prodesk-api.ipca.com:172.145.1.111"
+      - "dev-erp-login.ipca.com:172.145.1.112"
+      - "dev-erp-api.ipca.com:172.145.1.113"
+      - "dev-erp-internal-api.ipca.com:172.145.1.113"
+    # networks:
+    #   - nginx_network
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 4G
+# networks:
+#   nginx_network:
+#     external: true
