@@ -6,7 +6,7 @@
 
         public string Message { get; set; } = string.Empty;
 
-        public long UserId { get; set; }
+        public List<long> UserIds { get; set; } = new();
 
         public int CreatedAssignments { get; set; }
     }

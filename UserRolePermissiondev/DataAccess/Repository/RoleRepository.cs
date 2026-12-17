@@ -40,7 +40,7 @@ namespace UserRolePermissiondev.DataAccess.Repository
                  .ToList();
         }
 
-        public async Task<List<RoleAppResponseDto>>     GetAppsByRoleIdsAsync(
+        public async Task<List<RoleAppResponseDto>>GetAppsByRoleIdsAsync(
         long OrganizationId,
         List<long> roleIds)
         {
@@ -65,6 +65,29 @@ namespace UserRolePermissiondev.DataAccess.Repository
                 .ToListAsync();
 
             return result;
+        }
+
+
+     public async Task<List<RolesByAppResponseDto>> GetRolesByAppsAsync(
+     long organizationId,
+     List<long> appIds)
+        {
+            if (organizationId <= 0 || appIds == null || !appIds.Any())
+                return new List<RolesByAppResponseDto>();
+
+            var roles = await _context.Roles
+                .Where(role =>
+                    role.OrganizationId == organizationId && role.Status=="ACTV" &&
+                    appIds.Contains(role.AppId))
+                .GroupBy(role => role.RoleName)
+                .Select(group => new RolesByAppResponseDto
+                {
+                    RoleName = group.Key,
+                    RoleIds = group.Select(role => role.RoleId).Distinct().ToList()
+                })
+                .ToListAsync();
+
+            return roles;
         }
     }
 }   

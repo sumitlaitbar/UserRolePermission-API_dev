@@ -41,5 +41,19 @@ namespace UserRolePermissiondev.Controllers
 
             return Ok(apps);
         }
+      
+
+        [HttpPost("roles-by-apps")]
+        public async Task<IActionResult> GetRolesByApps(
+        [FromBody] RolesByAppsRequestDto request)
+        {
+            var roles = await _getRoleService.GetRolesByAppsAsync(
+                request.OrganizationId,
+                request.AppIds
+            );
+
+            return Ok(roles);
+        }
+
     }
 }

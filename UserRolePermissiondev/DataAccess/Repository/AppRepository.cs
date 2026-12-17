@@ -1,7 +1,9 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using PolicyAPI.Models.PermissionModels;
 using UserRolePermissiondev.DataAccess.Data;
 using UserRolePermissiondev.DataAccess.Repository.IRepository;
+using UserRolePermissiondev.Utilities.Dtos.ResponseDTOs;
 
 namespace UserRolePermissiondev.DataAccess.Repository
 {
@@ -32,6 +34,7 @@ namespace UserRolePermissiondev.DataAccess.Repository
 
             // Get unique apps associated with those roles.
             var apps = await query
+                .Where(role=>role.Status=="ACTV")
                 .Select(role => role.App)
                 .Distinct()
                 .OrderBy(app => app.AppName)
@@ -39,5 +42,7 @@ namespace UserRolePermissiondev.DataAccess.Repository
 
             return apps;
         }
+
+    
     }
-}
+}   

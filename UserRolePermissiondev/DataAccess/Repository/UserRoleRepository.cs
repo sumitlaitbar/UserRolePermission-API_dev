@@ -26,7 +26,7 @@ using UserRolePermissiondev.Models.DTOs.RequestDTOs;
 
                 return await _context.UserRoles
                     .AsNoTracking()
-                    .Where(x => x.UserId == userId)
+                    .Where(x => x.UserId == userId && x.Status=="ACTV")
                     .OrderBy(x => x.UserRoleId)
                     .ToListAsync();
             }
@@ -34,6 +34,7 @@ using UserRolePermissiondev.Models.DTOs.RequestDTOs;
             // POST: Add new assignments
             public async Task AddUserRolesAsync(List<UserRole> userRoles)
             {
+                
                 await _context.UserRoles.AddRangeAsync(userRoles);
 
                 await _context.SaveChangesAsync();
@@ -237,6 +238,7 @@ using UserRolePermissiondev.Models.DTOs.RequestDTOs;
                 .AsNoTracking()
                 .Where(x =>     
                     userIds.Contains(x.UserId) &&
+                    x.Status == "ACTV" && 
                     organizationUnitIds.Contains(x.OrganizationUnitId))
                     .Select(x => new UserRole
                     {

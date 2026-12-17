@@ -26,7 +26,7 @@ namespace UserRolePermissiondev.Controllers
                 }
                 if(request.RoleIds.Any(id=> id <= 0))
                 { 
-                return BadRequest("Valid ROlieids are required");
+                return BadRequest("Valid RoleIds are required");
                 }
 
            
@@ -37,6 +37,10 @@ namespace UserRolePermissiondev.Controllers
 
                 return Ok(apps);
             }
-        }
+
+
+  
+  
     }
+}
     

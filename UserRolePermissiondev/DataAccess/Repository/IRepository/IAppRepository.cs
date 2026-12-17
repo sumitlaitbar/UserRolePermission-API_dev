@@ -1,4 +1,5 @@
 ﻿using PolicyAPI.Models.PermissionModels;
+using UserRolePermissiondev.Utilities.Dtos.ResponseDTOs;
 
 namespace UserRolePermissiondev.DataAccess.Repository.IRepository
 {
@@ -8,5 +9,9 @@ namespace UserRolePermissiondev.DataAccess.Repository.IRepository
             long organizationId,
             List<long>? roleIds
         );
+
+     
     }
+
+
 }

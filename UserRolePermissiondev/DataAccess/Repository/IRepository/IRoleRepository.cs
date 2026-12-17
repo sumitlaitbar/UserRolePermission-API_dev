@@ -11,5 +11,10 @@ namespace UserRolePermissiondev.DataAccess.Repository.IRepository
         Task<List<RoleAppResponseDto>> GetAppsByRoleIdsAsync(
             long organizationId,
             List<long> roleIds);
+
+        Task<List<RolesByAppResponseDto>> GetRolesByAppsAsync(
+     long organizationId,
+     List<long> appIds
+ );
     }
 }

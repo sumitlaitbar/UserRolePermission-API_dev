@@ -44,7 +44,7 @@ namespace UserRolePermissiondev.Controllers
             [FromBody] CreateUserRoleRequestDto request)
         {
             if (request == null ||
-                request.UserId <= 0 ||
+                request.UserIds.Count == 0||
                 request.Assignments == null ||
                 request.Assignments.Count == 0)
             {
@@ -57,8 +57,8 @@ namespace UserRolePermissiondev.Controllers
             {
                 Success = true,
                 Message = "User roles assigned successfully.",
-                UserId = request.UserId,
-                CreatedAssignments = request.Assignments.Count
+                UserIds = request.UserIds,
+                CreatedAssignments = request.UserIds.Count*request.Assignments.Count
             };
 
             return Ok(response);
@@ -71,7 +71,7 @@ namespace UserRolePermissiondev.Controllers
         [FromBody] UpdateUserRoleRequestDto request)
         {
             if (request == null ||
-                request.UserId <= 0 ||
+                request.UserId<= 0 ||
                 request.RoleIdsToSync == null ||
                 request.RoleIdsToSync.Count == 0 ||
                 request.Assignments == null)

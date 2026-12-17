@@ -4,8 +4,9 @@ namespace UserRolePermissiondev.Models.DTOs.RequestDTOs
 {
     public class CreateUserRoleRequestDto
     {
-        [Range(1, long.MaxValue)]
-        public long UserId { get; set; }
+        [Required]
+        [MinLength(1)]
+        public List<long> UserIds { get; set; } = new();
 
         [Required]
         [MinLength(1)]

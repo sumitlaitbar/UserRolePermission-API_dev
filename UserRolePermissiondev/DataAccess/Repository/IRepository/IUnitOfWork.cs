@@ -10,7 +10,6 @@ namespace UserRolePermissiondev.DataAccess.Repository.IRepository
         void Save();
 
         IDisposable BeginTransaction();
-
         IOrganizationRepository Organization { get; }
 
         IRoleRepository Role { get; }

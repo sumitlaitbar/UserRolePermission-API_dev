@@ -30,7 +30,7 @@ services:
       - "dev-inventory-ledger-api.ipca.com:172.145.1.102"
       - "dev-notification-api.ipca.com:172.145.1.102"
       - "dev-app-permissions-api.ipca.com:172.145.1.102"
-      - "dev-app-permissions.ipca.com:172.145.1.102"
+      - "dev-app-permissions.ipca.com:172.145.1.102"    
       - "dev-workflow-engine.ipca.com:172.145.1.104"
       - "dev-workflow-api.ipca.com:172.145.1.104"
       - "dev-workflow.ipca.com:172.145.1.104"

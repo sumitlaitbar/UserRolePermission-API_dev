@@ -1,4 +1,6 @@
-﻿using UserRolePermissiondev.DataAccess.Repository.IRepository;
+﻿using PolicyAPI.Models.MasterModels;
+using UserRolePermissiondev.DataAccess.Repository;
+using UserRolePermissiondev.DataAccess.Repository.IRepository;
 using UserRolePermissiondev.Models.DTOs;
 using UserRolePermissiondev.Models.DTOs.ResponseDTOs;
 using UserRolePermissiondev.Services.RoleServices.Interface;
@@ -19,6 +21,21 @@ namespace UserRolePermissiondev.Services.RoleServices
         {
             return await roleRepository.GetAppsByRoleIdsAsync(
                 OrganizationId, roleIds);
+        }
+
+        public async Task<List<RolesByAppResponseDto>> GetRolesByAppsAsync(
+     long organizationId,
+     List<long> appIds)
+        {
+            if (organizationId <= 0 || appIds == null || !appIds.Any())
+                return new List<RolesByAppResponseDto>();
+
+            var roles = await roleRepository.GetRolesByAppsAsync(
+                organizationId,
+                appIds
+            );
+
+            return roles;
         }
     }
 }

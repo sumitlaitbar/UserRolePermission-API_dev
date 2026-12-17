@@ -1,4 +1,6 @@
 ﻿using PolicyAPI.Models.PermissionModels;
+using UserRolePermissiondev.Utilities.Dtos.RequestDTOs;
+using UserRolePermissiondev.Utilities.Dtos.ResponseDTOs;
 
 namespace UserRolePermissiondev.Services.AppServices.Interface
 {
@@ -8,5 +10,6 @@ namespace UserRolePermissiondev.Services.AppServices.Interface
             long OrganizationId,
             List<long>? RoleIds
         );
+
     }
 }

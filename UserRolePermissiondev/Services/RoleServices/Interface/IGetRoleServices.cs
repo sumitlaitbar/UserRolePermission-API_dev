@@ -11,5 +11,12 @@ namespace UserRolePermissiondev.Services.RoleServices.Interface
         Task<List<RoleAppResponseDto>> GetAppsByRoleIdsAsync(
             long OrganizationId,
             List<long> roleIds);
+
+        Task<List<RolesByAppResponseDto>> GetRolesByAppsAsync(
+     long organizationId,
+     List<long> appIds
+ );
     }
+
+
 }

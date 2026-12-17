@@ -17,6 +17,7 @@ namespace UserRolePermissiondev.DataAccess.Repository
         {
             var organizations = await _dbContext.Organizations
                 .AsNoTracking()
+                .Where(org=>org.Status=="ACTV")
                 .Select(org => new OrganizationResponseDto
                 {
                     OrganizationId = org.OrganizationId,

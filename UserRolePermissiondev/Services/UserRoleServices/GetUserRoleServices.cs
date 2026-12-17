@@ -35,11 +35,22 @@ namespace UserRolePermissiondev.Services.UserRoleServices
       CreateUserRoleRequestDto request)
         {
             if (request == null ||
-                request.UserId <= 0 ||
+                request.UserIds == null ||
+                request.UserIds.Count == 0 ||
                 request.Assignments == null ||
                 request.Assignments.Count == 0)
             {
                 throw new ArgumentException("Invalid assignment request.");
+            }
+
+            if (request.UserIds.Any(id => id <= 0))
+            {
+                throw new ArgumentException("Invalid UserIds");
+            }
+
+            if(request.UserIds.Distinct().Count() != request.UserIds.Count)
+            {
+
             }
 
             if (request.Assignments.Any(x =>
@@ -49,16 +60,26 @@ namespace UserRolePermissiondev.Services.UserRoleServices
                 throw new ArgumentException("Invalid RoleId or OrganizationUnitId.");
             }
 
-            var userRoles = request.Assignments.Select(assignment =>
-                new UserRole
+            var userRoles = new List<UserRole>();
+
+            foreach(var userId in request.UserIds)
+            {
+                foreach (var assignment in request.Assignments)
                 {
-                    UserId = request.UserId,
-                    RoleId = assignment.RoleId,
-                    OrganizationUnitId = assignment.OrganizationUnitId,
-                    Status = "ACTV",
-                    IsDefault = assignment.IsDefault ? 1 : 0,
-                    IsProfileVisible = assignment.IsProfileVisible ? 1 : 0
-                }).ToList();
+                    var userRole = new UserRole
+                    {
+                        UserId = userId,
+                        RoleId  = assignment.RoleId,
+                        OrganizationUnitId=assignment.OrganizationUnitId,
+                        Status="ACTV",
+                        IsDefault=assignment.IsDefault ? 1 : 0,
+                        IsProfileVisible = assignment.IsProfileVisible ? 1 : 0
+                    };
+
+                    userRoles.Add(userRole);
+                }
+            }
+
 
             await _userRoleRepository.AddUserRolesAsync(userRoles);
         }
